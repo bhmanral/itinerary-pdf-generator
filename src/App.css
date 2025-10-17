@@ -1,38 +1,252 @@
-.App {
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: #1a1a1a;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.generate-btn, .download-btn, .back-btn {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.preview {
+  padding: 20px;
+  text-align: left;
+}
+
+.header {
+  text-align: center;
+  border: solid transparent;
+  border-radius: 30px;
+  background: linear-gradient(to right, #4787e6, #ad5cc7);
+  margin-bottom: 20px;
+  margin-top: 30px;
+}
+
+.header h2{
+  color: #ffff;
+  font-size: 30px;
+}
+
+.header h1{
+  color: #ffff;
+  position: relative;
+  top: -10px;
+  font-size: 40px;
+}
+
+.header h3{
+  color: #ffff;
+  font-size: 30px;
+  position: relative;
+  top: -20px;
+  
+}
+
+.logo {
+  display: block;
+  margin: auto;
+  width: 120px;
+}
+
+.block {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.travelling{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #7b61ff;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.travel > div {
+  margin: 10px;
+  min-width: 150px;
+}
+
+.travel strong {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.footer {
+  text-align: center;
+  font-style: italic;
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.day-card {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 2px solid #ccc;
+  margin: 30px 0;
+  padding-bottom: 20px;
+}
+
+.day-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  background: #2f206e;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  text-align: center;
+  border-radius: 25px 25px;
+  min-width: 50px;
+}
+
+.day-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1;
+  padding: 20px;
+  gap: 20px;
+}
+
+.day-image {
+  width: 40%;
+  align-items: center;
+}
+
+.day-image img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+}
+
+.day-plan ul {
+  list-style-type: disc;
+  margin: 5px 0 0 20px;
+  color: #333;
+}
+
+.date-title {
+  margin-top: 10px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.date-title h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.plan-block {
+  background: #f7f7ff;
+  border-left: 4px solid #5a3fc0;
+  border-radius: 6px;
+  padding: 10px 15px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.date-title p {
+  color: #555;
+  margin: 0;
+  font-style: italic;
+}
+
+.day-plan {
+  width: 55%;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  justify-content: space-around;
+  gap: 50px;
 }
 
-.App-link {
-  color: #61dafb;
+.plan-block {
+  background: #f7f7ff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.plan-block strong {
+  display: block;
+  color: #2f206e;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.plan-block p {
+  margin: 0;
+  padding-left: 5px;
+  color: #333;
+}
+
+.flight-box {
+  margin-bottom: 15px;
+}
+
+.flight-box input {
+  margin-bottom: 8px;
+}
+
+.flight-box h3 {
+  font-size: 18px;
+  color: #3e3e3e;
+}
+
+.block p {
+  font-size: 16px;
+  margin-bottom: 5px;
 }
